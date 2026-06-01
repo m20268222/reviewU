@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>리뷰유 · 울산 영세 요식업 경영개선 데이터 활용 — TIM695</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Noto+Serif+KR:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar"><div class="progress"></div></div>
+
+<div class="presentation">
+
+  <!-- 01 표지 -->
+  <section class="slide slide-cover">
+    <div class="cover-mark anim anim-1">★ ★ ★ ★ ★</div>
+    <h1 class="cover-title anim anim-2">리뷰<span class="gold">유</span></h1>
+    <div class="cover-en anim anim-3">R E V I E W &nbsp;·&nbsp; U</div>
+    <div class="cover-poetic anim anim-4">울산 영세 요식업자 경영개선을 위한 데이터 활용</div>
+    <div class="cover-divider anim anim-5"></div>
+    <div class="cover-meta anim anim-6">
+      <div class="cover-meta-block"><div class="label">Course</div><div class="value">TIM695 · 2026</div></div>
+      <div class="cover-meta-block"><div class="label">Team</div>
+        <div class="cover-team">
+          <span class="m lead">이강원</span>
+          <span class="m">박상빈 · 김도형</span>
+          <span class="m">백여은 · 최호연</span>
+        </div>
+      </div>
+      <div class="cover-meta-block"><div class="label">Advisor</div><div class="value">변남석 교수</div></div>
+    </div>
+  </section>
+
+  <!-- 02 목차 -->
+  <section class="slide slide-contents">
+    <div class="eyebrow anim anim-1">Table of Contents</div>
+    <h2 class="contents-title anim anim-2">발표 순서</h2>
+    <div class="contents-list">
+      <div class="contents-item anim anim-3"><div class="num">01</div><div><div class="t-ko">배경 &amp; 문제정의</div><div class="t-sub">폐업 위기 · SCQ · 가설 선별</div></div><div class="pages">P. 03–09</div></div>
+      <div class="contents-item anim anim-4"><div class="num">02</div><div><div class="t-ko">현상분석</div><div class="t-sub">데이터 · 별점 · 불만 · 앱별 비교 · 사진 · 답글 · 인터뷰 · 연구</div></div><div class="pages">P. 10–21</div></div>
+      <div class="contents-item anim anim-5"><div class="num">03</div><div><div class="t-ko">해결 방향 &amp; 과제</div><div class="t-sub">바로 할 세 가지 · 기대효과</div></div><div class="pages">P. 22–28</div></div>
+      <div class="contents-item anim anim-6"><div class="num">04</div><div><div class="t-ko">향후 &amp; 마무리</div><div class="t-sub">향후 · 논의 · 배운 점</div></div><div class="pages">P. 29–34</div></div>
+    </div>
+  </section>
+
+  <!-- 03 PART 1 디바이더 -->
+  <section class="slide slide-divider">
+    <div class="divider-bgnum">01</div>
+    <div class="divider-eyebrow anim anim-1">Chapter One</div>
+    <div class="divider-num anim anim-2">01.</div>
+    <h2 class="divider-title anim anim-3">배경 &amp; 문제정의<span class="en">Background &amp; Problem</span></h2>
+    <p class="divider-subtitle anim anim-4">울산 요식업이 어디서 무너지는지부터 봅니다</p>
+    <div class="divider-nav">
+      <div class="divider-nav-item active"><span class="nn">01</span>배경</div>
+      <div class="divider-nav-item"><span class="nn">02</span>현상분석</div>
+      <div class="divider-nav-item"><span class="nn">03</span>해결</div>
+      <div class="divider-nav-item"><span class="nn">04</span>마무리</div>
+    </div>
+  </section>
+
+  <!-- 04 위기 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">01 · 배경</span><span class="h-en">Why Ulsan Restaurants</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">울산 음식점, 5년 안에 <span class="gold">열에 여덟</span>이 사라집니다</h2>
+    <p class="slide-subtitle anim anim-2">폐업의 1순위 원인은 경기가 아니라 사업 부진 — 경영을 바꾸면 살아남을 여지가 있다는 뜻</p>
+    <div class="stat-strip">
+      <div class="stat-cell red anim anim-3"><div class="s-num">56.6%</div><div class="s-label">울산 자영업 폐업률</div><div class="s-sub">2024 · 전국 최고</div></div>
+      <div class="stat-cell anim anim-4"><div class="s-num">21.5%</div><div class="s-label">음식점 5년 생존율</div><div class="s-sub">10곳 중 8곳 폐업</div></div>
+      <div class="stat-cell gold anim anim-5"><div class="s-num">50.2%</div><div class="s-label">폐업 1순위 사유</div><div class="s-sub">‘사업 부진’ (경영)</div></div>
+      <div class="stat-cell anim anim-6"><div class="s-num">18,528</div><div class="s-label">울산 폐업 사업자</div><div class="s-sub">신규 &lt; 폐업 임박</div></div>
+    </div>
+    <div class="takeaway anim anim-7"><span class="lead">짚을 점</span>폐업 1순위 원인이 ‘사업 부진’이라는 건, <strong>경영을 바꾸면 살 수 있다</strong>는 뜻입니다</div>
+    <div class="slide-footer"><span class="page-num">04 / 34</span><span class="src">출처 · 통계청 · 소상공인시장진흥공단 (2024)</span></div>
+  </section>
+
+  <!-- 05 SCQ -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">01 · 문제정의</span><span class="h-en">Problem · SCQ</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">데이터는 쌓이는데, <span class="gold">읽어내지 못합니다</span></h2>
+    <div class="scq-grid">
+      <div class="scq-card anim anim-2"><div class="scq-letter">S</div><div class="scq-name">Situation · 상황</div><div class="scq-text">영세 요식업자도 배달앱·POS·리뷰로<br>매일 많은 경영 데이터를 만들어냅니다</div></div>
+      <div class="scq-card anim anim-3"><div class="scq-letter">C</div><div class="scq-name">Complication · 전개</div><div class="scq-text">그런데 이를 경영 개선에 쓰는 방법이 없어<br>결정은 늘 감과 경험에 기댑니다</div></div>
+      <div class="scq-card q anim anim-4"><div class="scq-letter">Q</div><div class="scq-name">Question · 질문</div><div class="scq-text">지금 가진 데이터를 어떻게 활용하면<br>경영 개선으로 이어질까요?</div></div>
+    </div>
+    <div class="slide-footer"><span class="page-num">05 / 34</span><span class="src">출처 · 팀 문제정의 (SCQ)</span></div>
+  </section>
+
+  <!-- 06 가설 선별 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">01 · 문제 구조화</span><span class="h-en">Structuring</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">12개 가설에서 <span class="gold">리뷰·배달앱</span>이 남았습니다</h2>
+    <p class="slide-subtitle anim anim-2">‘리뷰 데이터’는 처음부터 정해둔 게 아니라, 우선순위로 추려 다다른 선택</p>
+    <div class="flow-row anim anim-3">
+      <div class="flow-box"><div class="fb-t">이슈트리</div><div class="fb-s">데이터 4영역</div></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box"><div class="fb-t">가설 12개</div><div class="fb-s">가설트리</div></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box"><div class="fb-t">Impact × Effort</div><div class="fb-s">McKinsey 우선순위</div></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box"><div class="fb-t">Top 5</div><div class="fb-s">리뷰 · 배달앱</div></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box final"><div class="fb-t">가설 4-4 · 4-3</div><div class="fb-s">최종 선택</div></div>
+    </div>
+    <div class="callout anim anim-4">매출·원가 같은 내부 자료는 밖에서 볼 수 없지만, <strong>리뷰와 배달앱 기록은 누구나 볼 수 있고 효과도 큽니다</strong></div>
+    <div class="slide-footer"><span class="page-num">06 / 34</span><span class="src">출처 · McKinsey Impact × Effort 우선순위화</span></div>
+  </section>
+
+  <!-- 07 손님은 리뷰부터 (factors chart) -->
+  <section class="slide" data-chart="factors">
+    <div class="slide-header"><span class="h-ko">01 · 배경</span><span class="h-en">Why Reviews</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">손님은 주문 전에 <span class="gold">리뷰부터</span> 봅니다</h2>
+    <p class="slide-subtitle anim anim-2">리뷰·평점·사진이 곧 매출 — 영세 사장님이 가장 적은 돈으로 바꿀 수 있는 곳</p>
+    <div class="two-col wide-left">
+      <div class="chart-box anim anim-3"><div class="ch-cap">주문 결정에 영향을 주는 요소 (%)</div><canvas id="ch-factors"></canvas></div>
+      <div class="kpi-stack">
+        <div class="kpi-card gold anim anim-4"><div class="k-label">리뷰 + 평점</div><div class="k-value">61%</div><div class="k-desc">주문을 정할 때 보는 것의 <strong>61%</strong>가 리뷰와 평점</div></div>
+        <div class="kpi-card anim anim-5"><div class="k-label">단일 1순위</div><div class="k-value">42.6%</div><div class="k-desc">가장 많이 보는 단일 요소가 <strong>리뷰</strong></div></div>
+        <div class="kpi-card anim anim-6"><div class="k-label">사진 효과</div><div class="k-value">6.78배</div><div class="k-desc">사진 올린 가게의 주문량 (미등록 대비)</div></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">07 / 34</span><span class="src">출처 · 요기요 파트너 공개 데이터</span></div>
+  </section>
+
+  <!-- 08 데이터 접근성 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">01 · 데이터</span><span class="h-en">Data Access</span></div>
+    <div class="two-col wide-right">
+      <div>
+        <div class="accent-line anim anim-1"></div>
+        <h2 class="slide-title anim anim-1" style="font-size:46px">쓸 수 있는<br>데이터부터<br><span class="gold">정직하게</span></h2>
+        <p class="slide-subtitle anim anim-2" style="margin-bottom:0;max-width:420px">무엇을 분석하느냐보다, 무엇을 구할 수 있느냐가 먼저였던 프로젝트</p>
+      </div>
+      <div class="access-stack">
+        <div class="access-card anim anim-3"><div class="ac-top"><span class="access-tag block">막힘</span><span class="ac-name">배민 · 쿠팡이츠</span></div><div class="ac-desc">리뷰가 앱 안에만 있어 웹에서 가져올 수 없었습니다</div></div>
+        <div class="access-card ok anim anim-4"><div class="ac-top"><span class="access-tag allow">가능</span><span class="ac-name">요기요 · 네이버 플레이스</span></div><div class="ac-desc">공개 리뷰라 별점·세부평가·사장답글까지 그대로 모았습니다</div></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">08 / 34</span><span class="src">출처 · 각 앱 공개 정책 확인</span></div>
+  </section>
+
+  <!-- 09 트랜지션 1→2 -->
+  <section class="slide slide-transition">
+    <div class="trans-prefix anim anim-1">End of Part 01</div>
+    <h2 class="trans-headline anim anim-2">쓸 데이터는 <span class="hl">정했습니다</span><br>이제 데이터로 현상을 확인합니다</h2>
+    <div class="trans-next anim anim-3"><span class="arrow">→</span>Part 02. 현상분석 · 데이터 · 별점 · 불만 · 앱별 비교 · 사진 · 답글</div>
+    <div class="slide-footer"><span class="page-num">09 / 34</span><span class="src">Part 1 of 4 · Continued in Part 2</span></div>
+  </section>
+
+  <!-- 10 PART 2 디바이더 -->
+  <section class="slide slide-divider">
+    <div class="divider-bgnum">02</div>
+    <div class="divider-eyebrow anim anim-1">Chapter Two</div>
+    <div class="divider-num anim anim-2">02.</div>
+    <h2 class="divider-title anim anim-3">현상분석<span class="en">Findings · The Data Speaks</span></h2>
+    <p class="divider-subtitle anim anim-4">세웠던 가설을 울산 리뷰 21,568건으로 직접 확인합니다 &nbsp;(이강원 · 데이터 분석)</p>
+    <div class="divider-nav">
+      <div class="divider-nav-item"><span class="nn">01</span>배경</div>
+      <div class="divider-nav-item active"><span class="nn">02</span>현상분석</div>
+      <div class="divider-nav-item"><span class="nn">03</span>해결</div>
+      <div class="divider-nav-item"><span class="nn">04</span>마무리</div>
+    </div>
+  </section>
+
+  <!-- 11 데이터·방법 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">02 · 현상분석</span><span class="h-en">Data &amp; Method</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">울산 리뷰 <span class="gold">21,568건</span>을 직접 모았습니다</h2>
+    <div class="stat-strip" style="flex:0;margin:24px 0 8px">
+      <div class="stat-cell gold anim anim-2"><div class="s-num">21,568</div><div class="s-label">직접 모은 리뷰</div><div class="s-sub">요기요 + 네이버</div></div>
+      <div class="stat-cell anim anim-3"><div class="s-num">7,625</div><div class="s-label">파악한 울산 가게</div><div class="s-sub">사실상 전 업소</div></div>
+      <div class="stat-cell anim anim-4"><div class="s-num">1,387</div><div class="s-label">가려낸 불만</div><div class="s-sub">LLM 분류</div></div>
+      <div class="stat-cell anim anim-5"><div class="s-num">2곳</div><div class="s-label">요기요 · 네이버</div><div class="s-sub">배민·쿠팡은 앱 전용이라 제외</div></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:30px">
+      <div class="detail-item anim anim-6"><div class="di-label">① 모으기</div><div class="di-text">요기요·네이버 공개 리뷰를 직접 크롤링</div></div>
+      <div class="detail-item anim anim-7"><div class="di-label">② 1차 거르기</div><div class="di-text">리뷰마다 붙은 별점을 먼저 활용</div></div>
+      <div class="detail-item anim anim-8"><div class="di-label">③ LLM 분류</div><div class="di-text">Claude가 문장을 읽어 아홉 갈래 불만으로 나눔 (‘안 짜요’ 같은 칭찬 오탐 제거)</div></div>
+    </div>
+    <div class="slide-footer"><span class="page-num">11 / 34</span><span class="src">출처 · 직접 수집 · LLM(Claude) 분류</span></div>
+  </section>
+
+  <!-- 12 별점 인플레 (3D) -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">02 · 가설 4-4</span><span class="h-en">Rating Inflation</span></div>
+    <div class="two-col">
+      <div class="star-stage anim anim-2"><div id="star-3d"></div><div class="stage-cap">★ Rating · 3D</div></div>
+      <div>
+        <div class="accent-line anim anim-1"></div>
+        <h2 class="slide-title anim anim-1" style="font-size:46px">요기요 별점의<br><span class="gold">93%가 ★5</span>입니다</h2>
+        <p class="slide-subtitle anim anim-2" style="margin-bottom:28px;max-width:440px">리뷰 이벤트로 점수가 올라가 있어, 별점만 봐선 좋은 가게가 가려지지 않습니다</p>
+        <div class="kpi-stack">
+          <div class="kpi-card gold anim anim-3"><div class="k-label">★5 비중</div><div class="k-value">93.3%</div><div class="k-desc">평균 별점 <strong>4.87</strong> · ★4 이상 97%</div></div>
+        </div>
+        <div class="callout anim anim-4" style="margin-top:24px">그래서 우리는 별점 대신 <strong>리뷰 글에 적힌 불만</strong>을 읽습니다</div>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">12 / 34</span><span class="src">출처 · 요기요 울산 리뷰 15,171건</span></div>
+  </section>
+
+  <!-- 13 불만 Top (complaint chart) -->
+  <section class="slide" data-chart="complaint">
+    <div class="slide-header"><span class="h-ko">02 · 가설 4-4</span><span class="h-en">Top Complaints</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">불만은 <span class="gold">맛·품질·배달·양</span>에 몰립니다</h2>
+    <p class="slide-subtitle anim anim-2">칭찬이 대부분이라 불만은 100건에 대여섯 건뿐이지만, 그 소수가 손님을 돌아서게 만듭니다</p>
+    <div class="two-col wide-left">
+      <div class="chart-box anim anim-3"><div class="ch-cap">유형별 불만 리뷰 수</div><canvas id="ch-complaint"></canvas></div>
+      <div class="kpi-stack">
+        <div class="kpi-card gold anim anim-4"><div class="k-label">반복 불만 Top 3</div><div class="k-value" style="font-size:34px">맛·품질 612</div><div class="k-desc">배달 <strong>288</strong> · 양 <strong>216</strong></div></div>
+        <div class="kpi-card anim anim-5"><div class="k-label">실제 사례</div><div class="k-desc" style="font-size:15px">“배달 오다 한쪽으로 쏠림”<br>“면이 다 불어서 왔다”<br>“피클·소스가 빠졌다”</div></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">13 / 34</span><span class="src">출처 · LLM 분류 불만 1,387건</span></div>
+  </section>
+
+  <!-- 14 플랫폼 비교 (platform chart) -->
+  <section class="slide" data-chart="platform">
+    <div class="slide-header"><span class="h-ko">02 · 어디서 보나</span><span class="h-en">Delivery App vs Naver</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">배달앱과 네이버, <span class="gold">불만이 다릅니다</span></h2>
+    <p class="slide-subtitle anim anim-2">같은 가게라도 어디서 보이느냐에 따라, 먼저 손볼 곳이 달라집니다</p>
+    <div class="two-col wide-left">
+      <div class="chart-box anim anim-3"><div class="ch-cap">배달앱·네이버 불만 비중 (%)</div><canvas id="ch-platform"></canvas></div>
+      <div class="detail-list" style="justify-content:center">
+        <div class="detail-item anim anim-4" style="border-color:var(--orange)"><div class="di-label" style="color:var(--orange)">배달앱 · 요기요</div><div class="di-text">배달 상태 · 주문 누락 · 양이 자주 걸립니다</div></div>
+        <div class="detail-item anim anim-5" style="border-color:var(--blue)"><div class="di-label" style="color:var(--blue)">플레이스 · 네이버</div><div class="di-text">응대 · 대기 · 매장 분위기가 더 많습니다</div></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">14 / 34</span><span class="src">출처 · 요기요 1,243 · 네이버 566 불만 비교</span></div>
+  </section>
+
+  <!-- 15 사진 6.78배 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">02 · 가설 4-3</span><span class="h-en">Photos → Orders</span></div>
+    <div class="two-col">
+      <div>
+        <div class="accent-line anim anim-1"></div>
+        <h2 class="slide-title anim anim-1" style="font-size:44px">사진을 올린 가게가<br><span class="gold">6.78배</span> 더 주문받습니다</h2>
+        <div class="mega-num anim anim-2" style="font-size:200px">6.78<span style="font-size:0.4em">배</span></div>
+        <div class="mega-sub anim anim-3">사진 올린 가게의 주문량 (미등록 대비)</div>
+      </div>
+      <div class="detail-list" style="justify-content:center">
+        <div class="detail-item anim anim-3"><div class="di-label">돈이 거의 안 듦</div><div class="di-text">메뉴 사진을 올리고 다듬는 건 비용이 거의 들지 않는데, 효과는 가장 빨리 옵니다</div></div>
+        <div class="detail-item anim anim-4"><div class="di-label">울산 직접 비교</div><div class="di-text">사진 많은 가게가 적은 가게보다 받는 반응 <strong>2.5배</strong></div></div>
+        <div class="detail-item anim anim-5"><div class="di-label">한계</div><div class="di-text">인기 덕도 있어 인과로 단정하지 않고 방향만 읽었습니다</div></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">15 / 34</span><span class="src">출처 · 요기요 파트너 공개 조사 · 울산 직접 비교</span></div>
+  </section>
+
+  <!-- 16 답글률 37% -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">02 · 숨은 발견</span><span class="h-en">Owner Replies</span></div>
+    <div class="two-col">
+      <div class="anim anim-2" style="text-align:center">
+        <div class="mega-num">37<span style="font-size:0.4em">%</span></div>
+        <div class="mega-sub">요기요 사장 답글 비율</div>
+      </div>
+      <div>
+        <div class="accent-line anim anim-1"></div>
+        <h2 class="slide-title anim anim-1" style="font-size:44px">사장님은 <span class="gold">이미</span><br>리뷰를 보고 있습니다</h2>
+        <p class="slide-subtitle anim anim-3" style="max-width:440px;margin-bottom:24px">울산 사장님 열에 넷이 리뷰에 직접 답글을 답니다.<br>이미 손님 말을 챙기고 있다는 행동</p>
+        <div class="callout anim anim-4">다만 수천 건을 손으로 읽고 정리하긴 불가능합니다. <strong>바로 여기서 데이터 분석이 필요합니다</strong></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">16 / 34</span><span class="src">출처 · 요기요 울산 사장 답글 집계</span></div>
+  </section>
+
+  <!-- 17 인터뷰 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">02 · 현장</span><span class="h-en">Interview</span></div>
+    <div class="two-col wide-right">
+      <div>
+        <div class="accent-line anim anim-1"></div>
+        <h2 class="slide-title anim anim-1" style="font-size:42px">사장님은 매일<br>리뷰를 보고 <span class="gold">있습니다</span></h2>
+        <p class="slide-subtitle anim anim-2" style="max-width:420px">데이터가 가리킨 곳을 사장님은 매일 겪고 있습니다</p>
+        <div class="byline anim anim-3">현장의 목소리 · <span class="name">백여은</span></div>
+      </div>
+      <div class="quote-card anim anim-3">
+        <div class="q-text">리뷰는 매일 봐요. 그런데 하루에도 수십 개씩 쌓이니까, 뭐가 진짜 문제인지 한눈에 안 들어와요</div>
+        <span class="q-cite">— 울산 남구 분식집 사장</span>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">17 / 34</span><span class="src">출처 · 현장 인터뷰</span></div>
+  </section>
+
+  <!-- 18 인터뷰 정리 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">02 · 현장</span><span class="h-en">Interview</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">사장님이 막힌 곳은 <span class="gold">정리</span>입니다</h2>
+    <div class="node-grid">
+      <div class="node-card anim anim-2"><div class="nd-tag">본다</div><div class="nd-title">매일 확인</div><div class="nd-desc">사장님은 이미 리뷰를 챙겨 봅니다. <strong>답글률 37%</strong>가 그 증거</div></div>
+      <div class="node-card anim anim-3"><div class="nd-tag">막힌다</div><div class="nd-title">정리가 숙제</div><div class="nd-desc">수천 건을 사람 손으로 나누고 우선순위 매기긴 불가능합니다</div></div>
+      <div class="node-card anim anim-4"><div class="nd-tag">바란다</div><div class="nd-title">행동으로</div><div class="nd-desc">“이번 달엔 이것부터”처럼 짚어주면 바로 움직일 수 있습니다</div></div>
+    </div>
+    <div class="callout anim anim-5">사장님의 감을 데이터가 받쳐주면, 고민이 곧장 <strong>행동으로</strong> 이어집니다</div>
+    <div class="slide-footer"><span class="page-num">18 / 34</span><span class="src">출처 · 현장 인터뷰</span></div>
+  </section>
+
+  <!-- 19 선행연구 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">02 · 바깥 근거</span><span class="h-en">Prior Research</span></div>
+    <div class="two-col wide-right">
+      <div>
+        <div class="accent-line anim anim-1"></div>
+        <h2 class="slide-title anim anim-1" style="font-size:42px">리뷰가 매출을<br>움직인다는 건<br><span class="gold">이미 밝혀졌습니다</span></h2>
+        <p class="slide-subtitle anim anim-2" style="max-width:400px">우리 데이터가 그 위에 서 있습니다</p>
+        <div class="byline anim anim-3">선행연구 · <span class="name">김도형</span></div>
+      </div>
+      <div class="stat-pair">
+        <div class="research-stat anim anim-3"><div class="rs-num">5~9%</div><div class="rs-label">별점 ★1 오르면 늘어나는 식당 매출</div><div class="rs-src">M. Luca, 하버드 경영대학원 · Yelp 연구 (2016)</div></div>
+        <div class="research-stat anim anim-4"><div class="rs-num">42.6%</div><div class="rs-label">주문을 정할 때 가장 많이 보는 것이 리뷰</div><div class="rs-src">배달앱 이용자 조사</div></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">19 / 34</span><span class="src">출처 · Luca (2016) · 배달앱 이용자 조사</span></div>
+  </section>
+
+  <!-- 20 종합 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">02 · 종합</span><span class="h-en">Synthesis</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">세 갈래가 <span class="gold">같은 곳</span>을 가리킵니다</h2>
+    <div class="node-grid">
+      <div class="node-card accent anim anim-2"><div class="nd-tag">데이터</div><div class="nd-title">21,568건</div><div class="nd-desc">리뷰가 직접 보여준 반복 불만과 사진 효과</div></div>
+      <div class="node-card accent anim anim-3"><div class="nd-tag" style="color:var(--clay)">현장</div><div class="nd-title">사장님의 목소리</div><div class="nd-desc">체감한 변화 — 백여은</div></div>
+      <div class="node-card accent anim anim-4"><div class="nd-tag" style="color:var(--green)">연구</div><div class="nd-title">바깥의 근거</div><div class="nd-desc">리뷰·평점·사진과 매출의 관계 — 김도형</div></div>
+    </div>
+    <div class="callout anim anim-5">매출 장부를 직접 볼 순 없지만, 세 갈래가 한 방향을 가리키면 <strong>충분히 믿을 만한 그림</strong>입니다</div>
+    <div class="slide-footer"><span class="page-num">20 / 34</span><span class="src">출처 · 데이터 · 인터뷰 · 선행연구 종합</span></div>
+  </section>
+
+  <!-- 21 트랜지션 2→3 -->
+  <section class="slide slide-transition">
+    <div class="trans-prefix anim anim-1">End of Part 02</div>
+    <h2 class="trans-headline anim anim-2">현상은 <span class="hl">분명합니다</span>.<br>이제 뭐부터 하면 좋을까요?</h2>
+    <div class="trans-next anim anim-3"><span class="arrow">→</span>Part 03. 해결 방향 &amp; 과제</div>
+    <div class="slide-footer"><span class="page-num">21 / 34</span><span class="src">Part 2 of 4 · Continued in Part 3</span></div>
+  </section>
+
+  <!-- 22 PART 3 디바이더 -->
+  <section class="slide slide-divider">
+    <div class="divider-bgnum">03</div>
+    <div class="divider-eyebrow anim anim-1">Chapter Three</div>
+    <div class="divider-num anim anim-2">03.</div>
+    <h2 class="divider-title anim anim-3">해결 방향 &amp; 과제<span class="en">Solution</span></h2>
+    <p class="divider-subtitle anim anim-4">데이터가 가리킨 세 곳을, 돈 거의 들이지 않고 바로 손봅니다</p>
+    <div class="divider-nav">
+      <div class="divider-nav-item"><span class="nn">01</span>배경</div>
+      <div class="divider-nav-item"><span class="nn">02</span>현상분석</div>
+      <div class="divider-nav-item active"><span class="nn">03</span>해결</div>
+      <div class="divider-nav-item"><span class="nn">04</span>마무리</div>
+    </div>
+  </section>
+
+  <!-- 23 해결 개요 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">03 · 해결</span><span class="h-en">Overview</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">바로 할 수 있는 <span class="gold">세 가지</span>부터 합니다</h2>
+    <p class="slide-subtitle anim anim-2">새 앱도, 큰 비용도 필요 없습니다. 이미 쌓인 리뷰만으로 오늘 시작할 수 있습니다</p>
+    <div class="node-grid">
+      <div class="node-card red anim anim-3"><div class="nd-num">①</div><div class="nd-title">반복 불만 줄이기</div><div class="nd-desc">가장 자주 나온 맛·품질·배달·양부터 점검</div></div>
+      <div class="node-card anim anim-4"><div class="nd-num">②</div><div class="nd-title">사진·설명 다듬기</div><div class="nd-desc">가장 적은 돈으로 주문을 가장 빨리 끌어올림</div></div>
+      <div class="node-card anim anim-5"><div class="nd-num">③</div><div class="nd-title">보는 곳에 맞추기</div><div class="nd-desc">배달앱과 네이버, 손님이 보는 곳에 맞춤</div></div>
+    </div>
+    <div class="slide-footer"><span class="page-num">23 / 34</span><span class="src">출처 · 현상분석 종합</span></div>
+  </section>
+
+  <!-- 24 과제 ① 불만 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">03 · 과제 ①</span><span class="h-en">Fix Complaints</span></div>
+    <div class="action-head anim anim-1"><span class="a-no">과제 ①</span></div>
+    <h2 class="slide-title anim anim-1">가장 자주 나온 <span class="gold">불만부터</span> 줄입니다</h2>
+    <p class="slide-subtitle anim anim-2">맛·품질·배달·양 — 이 셋이 전체 불만의 절반을 넘습니다</p>
+    <div class="action-rows">
+      <div class="action-row anim anim-3"><div class="ar-key"><span class="hl-gold">맛·품질 <span class="n">612</span>건</span></div><div class="ar-desc">레시피와 간을 일정하게, 같은 맛이 매번 나오게</div></div>
+      <div class="action-row anim anim-4"><div class="ar-key" style="color:var(--orange)">배달 <span class="n">288</span>건</div><div class="ar-desc">포장과 동선을 바꿔 쏠림·불음을 줄임</div></div>
+      <div class="action-row anim anim-5"><div class="ar-key hl-gold">양 <span class="n">216</span>건</div><div class="ar-desc">기본 양을 다시 보고, 메뉴에 양을 솔직히 적음</div></div>
+    </div>
+    <div class="slide-footer"><span class="page-num">24 / 34</span><span class="src">출처 · 불만 Top 3 (LLM 분류)</span></div>
+  </section>
+
+  <!-- 25 과제 ② 사진 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">03 · 과제 ②</span><span class="h-en">Photos</span></div>
+    <div class="action-head anim anim-1"><span class="a-no">과제 ②</span></div>
+    <h2 class="slide-title anim anim-1">사진은 가장 싸고 <span class="gold">빠른 개선</span>입니다</h2>
+    <p class="slide-subtitle anim anim-2">돈은 거의 안 드는데 주문은 가장 먼저 움직입니다 &nbsp;(6.78배)</p>
+    <div class="action-rows">
+      <div class="action-row anim anim-3"><div class="ar-key hl-gold">대표 메뉴 5장 이상</div><div class="ar-desc">잘 나가는 메뉴부터 밝고 선명하게</div></div>
+      <div class="action-row anim anim-4"><div class="ar-key hl-gold">실물과 똑같이</div><div class="ar-desc">받았을 때 실망이 없게 양과 구성 그대로</div></div>
+      <div class="action-row anim anim-5"><div class="ar-key hl-gold">분기마다 갱신</div><div class="ar-desc">계절 메뉴와 신메뉴를 제때 바꿔 달기</div></div>
+    </div>
+    <div class="slide-footer"><span class="page-num">25 / 34</span><span class="src">출처 · 가설 4-3</span></div>
+  </section>
+
+  <!-- 26 과제 ③ 채널 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">03 · 과제 ③</span><span class="h-en">By Channel</span></div>
+    <div class="action-head anim anim-1"><span class="a-no">과제 ③</span></div>
+    <h2 class="slide-title anim anim-1">손님이 보는 <span class="gold">곳에 맞춰</span> 손봅니다</h2>
+    <p class="slide-subtitle anim anim-2">같은 가게라도 어디서 보이느냐에 따라 불만이 다릅니다</p>
+    <div class="action-rows">
+      <div class="action-row anim anim-3" style="border-left-color:var(--orange)"><div class="ar-key" style="color:var(--orange)">배달앱 · 요기요</div><div class="ar-desc">배달 상태와 주문 정확성, 양을 먼저 잡음</div></div>
+      <div class="action-row anim anim-4" style="border-left-color:var(--blue)"><div class="ar-key" style="color:var(--blue)">플레이스 · 네이버</div><div class="ar-desc">응대와 대기, 매장 분위기를 먼저 챙김</div></div>
+    </div>
+    <div class="slide-footer"><span class="page-num">26 / 34</span><span class="src">출처 · 배달앱·네이버 비교</span></div>
+  </section>
+
+  <!-- 27 기대효과 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">03 · 기대효과</span><span class="h-en">Expected</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">작은 변화가 <span class="gold">별점을 바꿉니다</span></h2>
+    <div class="effect-grid">
+      <div class="effect-col anim anim-2"><div class="e-tag">덜어낸다</div><div class="e-title">낮은 별점 ↓</div><div class="e-desc">반복 불만이 줄면, 가게를 떠나게 만들던 한두 줄이 사라집니다</div></div>
+      <div class="effect-col anim anim-3"><div class="e-tag">끌어온다</div><div class="e-title">새 주문 ↑</div><div class="e-desc">사진과 설명이 좋아지면 처음 보는 손님이 더 들어옵니다</div></div>
+      <div class="effect-col anim anim-4"><div class="e-tag">붙잡는다</div><div class="e-title">재방문 ↑</div><div class="e-desc">답글로 챙기는 가게라는 인상이 단골을 만듭니다</div></div>
+    </div>
+    <div class="callout anim anim-5">큰돈 들이지 않은 세 가지가 모이면, <strong>버티던 가게가 다시 도는 가게</strong>로 바뀝니다</div>
+    <div class="slide-footer"><span class="page-num">27 / 34</span><span class="src">출처 · 기대효과 (정성)</span></div>
+  </section>
+
+  <!-- 28 트랜지션 3→4 -->
+  <section class="slide slide-transition">
+    <div class="trans-prefix anim anim-1">End of Part 03</div>
+    <h2 class="trans-headline anim anim-2">사장님은 오늘 <span class="hl">바로 시작</span>할 수 있습니다.<br>이제 남은 이야기를 정리합니다</h2>
+    <div class="trans-next anim anim-3"><span class="arrow">→</span>Part 04. 향후 · 논의 · 마무리</div>
+    <div class="slide-footer"><span class="page-num">28 / 34</span><span class="src">Part 3 of 4 · Continued in Part 4</span></div>
+  </section>
+
+  <!-- 29 PART 4 디바이더 -->
+  <section class="slide slide-divider">
+    <div class="divider-bgnum">04</div>
+    <div class="divider-eyebrow anim anim-1">Chapter Four</div>
+    <div class="divider-num anim anim-2">04.</div>
+    <h2 class="divider-title anim anim-3">향후 &amp; 마무리<span class="en">Closing</span></h2>
+    <p class="divider-subtitle anim anim-4">프로젝트의 다음 걸음과 배운 점을 정리합니다</p>
+    <div class="divider-nav">
+      <div class="divider-nav-item"><span class="nn">01</span>배경</div>
+      <div class="divider-nav-item"><span class="nn">02</span>현상분석</div>
+      <div class="divider-nav-item"><span class="nn">03</span>해결</div>
+      <div class="divider-nav-item active"><span class="nn">04</span>마무리</div>
+    </div>
+  </section>
+
+  <!-- 30 향후 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">04 · 향후</span><span class="h-en">Next Steps</span></div>
+    <div class="two-col wide-right">
+      <div>
+        <div class="accent-line anim anim-1"></div>
+        <h2 class="slide-title anim anim-1">여기서<br>멈추지 <span class="gold">않습니다</span></h2>
+        <p class="slide-subtitle anim anim-2" style="max-width:400px">이번엔 요기요·네이버로 길을 텄습니다.<br>다음은 빈 곳을 채우고 도구로 만드는 일</p>
+      </div>
+      <div class="detail-list">
+        <div class="detail-item anim anim-3"><div class="di-label">더 넓게</div><div class="di-text"><strong>배민·쿠팡이츠 확보</strong> — 막혀 있던 두 앱까지 더해 그림을 완성</div></div>
+        <div class="detail-item anim anim-4"><div class="di-label">더 깊게</div><div class="di-text"><strong>매출 데이터 연결</strong> — 사장님 동의를 받아 리뷰와 실제 매출을 맞춰 봄</div></div>
+        <div class="detail-item anim anim-5"><div class="di-label">손에 쥐게</div><div class="di-text"><strong>자동 리포트 도구화</strong> — 사장님이 버튼 한 번으로 받아 보게 만듦</div></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span class="page-num">30 / 34</span><span class="src">출처 · 향후 계획</span></div>
+  </section>
+
+  <!-- 31 논의 -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">04 · 논의</span><span class="h-en">Discussion</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">솔직하게 <span class="gold">남는 질문들</span></h2>
+    <div class="node-grid">
+      <div class="node-card red anim anim-2"><div class="nd-tag">데이터</div><div class="nd-title">별점이 다 높음</div><div class="nd-desc">리뷰 이벤트로 점수가 부풀어, 별점만으론 가게를 가리기 어려움</div></div>
+      <div class="node-card red anim anim-3"><div class="nd-tag">해석</div><div class="nd-title">인과가 아님</div><div class="nd-desc">사진 많은 가게가 잘되는 건 인기 덕도 있어, 방향만 읽음</div></div>
+      <div class="node-card red anim anim-4"><div class="nd-tag">범위</div><div class="nd-title">다룬 앱이 한정적</div><div class="nd-desc">배민·쿠팡이츠를 못 넣어, 배달 전체로 넓히는 건 다음 과제</div></div>
+    </div>
+    <div class="callout anim anim-5">이런 한계가 있어도, <strong>세 갈래가 한 방향을 가리킨다는 사실</strong>은 충분히 단단합니다</div>
+    <div class="slide-footer"><span class="page-num">31 / 34</span><span class="src">출처 · 논의 사항</span></div>
+  </section>
+
+  <!-- 32 Learning Reflection -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">04 · 배운 점</span><span class="h-en">Learning Reflection</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">이번 프로젝트에서 <span class="gold">배운 것</span></h2>
+    <div class="node-grid">
+      <div class="node-card accent anim anim-2"><div class="nd-tag">데이터</div><div class="nd-title">접근성이 곧 현실</div><div class="nd-desc">무엇을 분석하느냐보다, 무엇을 구하느냐가 먼저였습니다</div></div>
+      <div class="node-card accent anim anim-3"><div class="nd-tag">작은 데이터</div><div class="nd-title">공개로도 충분</div><div class="nd-desc">거창한 내부 자료 없이, 공개 리뷰만으로 답을 찾았습니다</div></div>
+      <div class="node-card accent anim anim-4"><div class="nd-tag">함께</div><div class="nd-title">역할이 모여 그림</div><div class="nd-desc">수집·분석·현장·연구가 각자 한 조각씩 맞춰 하나가 됐습니다</div></div>
+    </div>
+    <div class="slide-footer"><span class="page-num">32 / 34</span><span class="src">Learning Reflection</span></div>
+  </section>
+
+  <!-- 33 References -->
+  <section class="slide">
+    <div class="slide-header"><span class="h-ko">04 · 참고</span><span class="h-en">References</span></div>
+    <div class="accent-line anim anim-1"></div>
+    <h2 class="slide-title anim anim-1">참고 자료</h2>
+    <div class="refs-grid">
+      <div class="ref anim anim-2"><strong>통계청 · 소상공인시장진흥공단</strong> — 울산 폐업률 · 음식점 생존율 (2024)</div>
+      <div class="ref anim anim-2"><strong>요기요 파트너센터</strong> — 공개 리뷰 · 세부평가 · 사장답글</div>
+      <div class="ref anim anim-3"><strong>네이버 플레이스</strong> — 울산 음식점 방문자 리뷰</div>
+      <div class="ref anim anim-3"><strong>M. Luca (2016)</strong> — Reviews, Reputation, and Revenue: Yelp.com, HBS</div>
+      <div class="ref anim anim-4"><strong>배달앱 이용자 조사</strong> — 주문 결정 영향 요소</div>
+      <div class="ref anim anim-4"><strong>Anthropic Claude</strong> — 리뷰 불만 유형 분류 (LLM)</div>
+    </div>
+    <div class="slide-footer"><span class="page-num">33 / 34</span><span class="src">References</span></div>
+  </section>
+
+  <!-- 34 마무리 / 감사 -->
+  <section class="slide slide-thanks">
+    <div class="thanks-mark anim anim-1">★ ★ ★ ★ ★</div>
+    <h2 class="thanks-title anim anim-2">손님은 이미<br><span class="gold">답을 남겼습니다</span></h2>
+    <p class="thanks-sub anim anim-3">우리는 그 말을 읽기 좋게 정리했을 뿐입니다</p>
+    <div class="thanks-team anim anim-4">리뷰유 &nbsp;·&nbsp; 이강원 · 박상빈 · 김도형 · 백여은 · 최호연</div>
+  </section>
+
+</div>
+
+<div class="slide-indicator"><span class="current">01</span> / <span class="total">34</span></div>
+<div class="nav-hint">이동 <kbd>↓</kbd><kbd>↑</kbd><kbd>Space</kbd></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="three_scene.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
